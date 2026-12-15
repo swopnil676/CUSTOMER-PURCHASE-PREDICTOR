@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>ShopSmart Purchase Predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap navrow">
+    <a class="logo" href="/">shop<b>smart</b></a>
+    <span class="tag">Purchase Predictor</span>
+    <div class="status" id="status" role="status"><i></i><span>Connecting…</span></div>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <section aria-label="Session details">
+    <h1>Will this visitor buy?</h1>
+    <p class="lead">Describe one shopping session, then press <strong>Predict purchase</strong>.</p>
+    <div class="chips"><span>Try an example</span>
+      <button type="button" data-preset="browsing">Casual browser</button>
+      <button type="button" data-preset="buyer">Ready to buy</button>
+      <button type="button" data-preset="bounce">Quick bounce</button>
+    </div>
+    <form id="form" autocomplete="off" novalidate></form>
+  </section>
+
+  <aside class="buybox" aria-live="polite">
+    <div class="box">
+      <h2>Purchase chance</h2>
+      <div class="ringwrap">
+        <svg viewBox="0 0 180 180" class="ring" role="img" aria-label="Purchase probability ring">
+          <circle cx="90" cy="90" r="74" class="rtrack"/>
+          <circle cx="90" cy="90" r="74" class="rfill" id="ring" pathLength="100"/>
+          <line x1="90" y1="6" x2="90" y2="28" class="rtick" transform="rotate(56.27 90 90)"/>
+        </svg>
+        <div class="center"><b id="pct">–</b><small>chance</small></div>
+      </div>
+      <p id="verdict" class="verdict">Not predicted yet</p>
+      <p id="compare" class="compare">Fill in the session, then press Predict.</p>
+      <button type="button" id="predict" class="btn gold">Predict purchase</button>
+      <button type="button" id="reset" class="btn plain">Reset form</button>
+      <p class="err" id="err" hidden></p>
+      <p class="note">The white tick on the ring is the 15.6% average, how often sessions in the training data ended in a purchase. The model says “likely” only above 50%, so compare against the tick.</p>
+    </div>
+    <p class="foot">Model: <span id="model">Random Forest</span> · trained on 12,205 sessions</p>
+  </aside>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopSmart Purchase Predictor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap navrow">
+    <a class="logo" href="/">shop<b>smart</b></a>
+    <span class="tag">Purchase Predictor</span>
+    <div class="status" id="status" role="status"><i></i><span>Connecting…</span></div>
+  </div>
+</header>
+<div class="sub">
+  <div class="wrap subrow">
+    <span>Try an example:</span>
+    <button type="button" data-preset="browsing">Casual browser</button>
+    <button type="button" data-preset="buyer">Ready to buy</button>
+    <button type="button" data-preset="bounce">Quick bounce</button>
+  </div>
+</div>
+
+<main class="wrap layout">
+  <section aria-label="Session details">
+    <h1>Will this visitor buy?</h1>
+    <p class="lead">Enter what you know about one shopping session, then press <strong>Predict purchase</strong>.</p>
+    <form id="form" autocomplete="off" novalidate></form>
+  </section>
+
+  <aside class="buybox" aria-live="polite">
+    <div class="box">
+      <h2>Purchase chance</h2>
+      <div class="big"><b id="pct">–</b></div>
+      <p id="verdict" class="verdict">Not predicted yet</p>
+      <div class="bar" aria-hidden="true"><div id="bar"></div><span id="tick" title="Average session: 15.6%"></span></div>
+      <div class="scale"><span>0%</span><span>Average 15.6%</span><span>100%</span></div>
+      <p id="compare" class="compare">Fill in the session, then press Predict.</p>
+      <button type="button" id="predict" class="btn yellow">Predict purchase</button>
+      <button type="button" id="reset" class="btn plain">Reset form</button>
+      <p class="err" id="err" hidden></p>
+      <p class="note">The model says “likely” only above 50%. Compare the percentage with the 15.6% average, which is how often sessions in the training data ended in a purchase.</p>
+    </div>
+    <p class="foot">Model: <span id="model">Random Forest</span> · trained on 12,205 sessions</p>
+  </aside>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
