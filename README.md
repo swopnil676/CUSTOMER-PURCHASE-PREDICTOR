@@ -4,17 +4,18 @@ An end-to-end Machine Learning project that predicts whether an online visitor i
 
 The project uses a trained Machine Learning classification model and a FastAPI backend to provide real-time purchase predictions through a REST API.
 
+## 📸 Application Preview
+
+<!-- Add your application screenshot inside the repository and update the image path below. -->
+
+<img width="1675" height="912" alt="image" src="https://github.com/user-attachments/assets/831b55fa-8c7b-4f6e-a77a-aec1fd8c3d38" />
+
+
 ## 🚀 Live Application
 
 **Try the application here:**
 
 🔗 [Customer Purchase Predictor](https://customer-purchase-predictor.onrender.com)
-
-## 📸 Application Preview
-
-<!-- Add your application screenshot inside the repository and update the image path below. -->
-
-![Application Preview](images/application-preview.png)
 
 ## ✨ Features
 
