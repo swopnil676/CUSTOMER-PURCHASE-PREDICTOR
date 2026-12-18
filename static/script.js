@@ -1,4 +1,4 @@
-const API_BASE = ""; // same origin. Set to e.g. "https://your-app.onrender.com" only if the UI is hosted elsewhere.
+const API_BASE = "http://127.0.0.1:8001"; // same origin. Set to e.g. "https://your-app.onrender.com" only if the UI is hosted elsewhere.
 const BASELINE = 0.1563; // share of purchase sessions in the training data
 
 const MONTHS = ["Jan","Feb","Mar","Apr","May","June","Jul","Aug","Sep","Oct","Nov","Dec"];
