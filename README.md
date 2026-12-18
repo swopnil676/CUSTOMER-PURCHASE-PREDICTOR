@@ -15,7 +15,7 @@ The project uses a trained Machine Learning classification model and a FastAPI b
 
 **Try the application here:**
 
-🔗 [Customer Purchase Predictor](https://customer-purchase-predictor.onrender.com)
+🔗 [Customer Purchase Predictor](https://customer-purchase-predictor-1.onrender.com/)
 
 ## ✨ Features
 
